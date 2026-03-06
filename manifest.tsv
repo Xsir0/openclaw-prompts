@@ -1,0 +1,109 @@
+category	mode	path	note
+workspace_templates	direct_or_bootstrap	AGENTS.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+docs_explainer	reference_only	docs/concepts/agent-workspace.md	Docs that explain how prompts are assembled and cached.
+docs_explainer	reference_only	docs/concepts/system-prompt.md	Docs that explain how prompts are assembled and cached.
+docs_explainer	reference_only	docs/reference/prompt-caching.md	Docs that explain how prompts are assembled and cached.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/AGENTS.dev.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/AGENTS.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/BOOT.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/BOOTSTRAP.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/HEARTBEAT.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/IDENTITY.dev.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/IDENTITY.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/SOUL.dev.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/SOUL.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/TOOLS.dev.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/TOOLS.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/USER.dev.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+workspace_templates	direct_or_bootstrap	docs/reference/templates/USER.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+docs_explainer	reference_only	docs/start/bootstrapping.md	Docs that explain how prompts are assembled and cached.
+skills_on_demand	on_demand_read	extensions/acpx/skills/acp-router/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	extensions/diffs/skills/diffs/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	extensions/feishu/skills/feishu-doc/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	extensions/feishu/skills/feishu-drive/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	extensions/feishu/skills/feishu-perm/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	extensions/feishu/skills/feishu-wiki/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	extensions/lobster/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	extensions/open-prose/skills/prose/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+runtime_prompt_assembly	direct_runtime_logic	extensions/open-prose/skills/prose/guidance/system-prompt.md	Core code that assembles or transforms prompts before model execution.
+extension_prompt_assets	extension_specific	extensions/open-prose/skills/prose/state/filesystem.md	Extension-specific prompt or guidance assets.
+skills_on_demand	on_demand_read	skills/1password/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/apple-notes/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/apple-reminders/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/bear-notes/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/blogwatcher/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/blucli/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/bluebubbles/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/camsnap/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/canvas/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/clawhub/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/coding-agent/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/discord/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/eightctl/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/gemini/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/gh-issues/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/gifgrep/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/github/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/gog/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/goplaces/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/healthcheck/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/himalaya/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/imsg/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/mcporter/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/model-usage/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/nano-banana-pro/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/nano-pdf/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/notion/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/obsidian/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/openai-image-gen/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/openai-whisper-api/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/openai-whisper/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/openhue/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/oracle/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/ordercli/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/peekaboo/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/sag/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/session-logs/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/sherpa-onnx-tts/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/skill-creator/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/slack/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/songsee/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/sonoscli/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/spotify-player/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/summarize/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/things-mac/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/tmux/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/trello/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/video-frames/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/voice-call/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/wacli/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/weather/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+skills_on_demand	on_demand_read	skills/xurl/SKILL.md	Skill instructions are listed in the system prompt and read on demand via the read tool.
+runtime_prompt_assembly	direct_runtime_logic	src/agents/pi-embedded-runner/system-prompt.ts	Core code that assembles or transforms prompts before model execution.
+runtime_prompt_assembly	direct_runtime_logic	src/agents/sanitize-for-prompt.ts	Core code that assembles or transforms prompts before model execution.
+runtime_prompt_assembly	direct_runtime_logic	src/agents/skills.ts	Core code that assembles or transforms prompts before model execution.
+runtime_prompt_assembly	direct_runtime_logic	src/agents/skills/workspace.ts	Core code that assembles or transforms prompts before model execution.
+runtime_prompt_assembly	direct_runtime_logic	src/agents/system-prompt-params.ts	Core code that assembles or transforms prompts before model execution.
+runtime_prompt_assembly	direct_runtime_logic	src/agents/system-prompt-report.ts	Core code that assembles or transforms prompts before model execution.
+runtime_prompt_assembly	direct_runtime_logic	src/agents/system-prompt.ts	Core code that assembles or transforms prompts before model execution.
+message_templates	message_or_export_template	src/agents/workspace-templates.ts	Outbound message / export templates rather than model-facing system prompts.
+misc_prompt_related	misc	src/auto-reply/reply.triggers.group-intro-prompts.cases.ts	Prompt-adjacent source file kept for completeness.
+runtime_prompt_assembly	direct_runtime_logic	src/auto-reply/reply/commands-system-prompt.ts	Core code that assembles or transforms prompts before model execution.
+message_templates	message_or_export_template	src/auto-reply/reply/export-html/template.css	Outbound message / export templates rather than model-facing system prompts.
+message_templates	message_or_export_template	src/auto-reply/reply/export-html/template.html	Outbound message / export templates rather than model-facing system prompts.
+message_templates	message_or_export_template	src/auto-reply/reply/export-html/template.js	Outbound message / export templates rather than model-facing system prompts.
+runtime_prompt_assembly	direct_runtime_logic	src/auto-reply/reply/response-prefix-template.ts	Core code that assembles or transforms prompts before model execution.
+runtime_prompt_assembly	direct_runtime_logic	src/auto-reply/reply/session-reset-prompt.ts	Core code that assembles or transforms prompts before model execution.
+cli_and_onboarding_prompts	interactive_ui_prompt	src/cli/prompt.ts	CLI / onboarding / configuration prompts shown to the operator.
+misc_prompt_related	misc	src/commands/auth-choice-prompt.ts	Prompt-adjacent source file kept for completeness.
+cli_and_onboarding_prompts	interactive_ui_prompt	src/commands/doctor-prompter.ts	CLI / onboarding / configuration prompts shown to the operator.
+runtime_prompt_assembly	direct_runtime_logic	src/gateway/agent-prompt.ts	Core code that assembles or transforms prompts before model execution.
+cli_and_onboarding_prompts	interactive_ui_prompt	src/gateway/gateway-config-prompts.shared.ts	CLI / onboarding / configuration prompts shown to the operator.
+runtime_prompt_assembly	direct_runtime_logic	src/gateway/openresponses-prompt.ts	Core code that assembles or transforms prompts before model execution.
+workspace_templates	direct_or_bootstrap	src/gateway/server-methods/AGENTS.md	Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces.
+message_templates	message_or_export_template	src/line/flex-templates.ts	Outbound message / export templates rather than model-facing system prompts.
+message_templates	message_or_export_template	src/line/template-messages.ts	Outbound message / export templates rather than model-facing system prompts.
+cli_and_onboarding_prompts	interactive_ui_prompt	src/terminal/prompt-select-styled.ts	CLI / onboarding / configuration prompts shown to the operator.
+cli_and_onboarding_prompts	interactive_ui_prompt	src/terminal/prompt-style.ts	CLI / onboarding / configuration prompts shown to the operator.
+cli_and_onboarding_prompts	interactive_ui_prompt	src/wizard/clack-prompter.ts	CLI / onboarding / configuration prompts shown to the operator.
+cli_and_onboarding_prompts	interactive_ui_prompt	src/wizard/prompts.ts	CLI / onboarding / configuration prompts shown to the operator.

@@ -1,0 +1,655 @@
+{
+  "generatedAt": "2026-03-06T09:40:37.325Z",
+  "repo": "/opt/openclaw",
+  "totalFiles": 108,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/concepts/agent-workspace.md",
+      "category": "docs_explainer",
+      "mode": "reference_only",
+      "note": "Docs that explain how prompts are assembled and cached."
+    },
+    {
+      "path": "docs/concepts/system-prompt.md",
+      "category": "docs_explainer",
+      "mode": "reference_only",
+      "note": "Docs that explain how prompts are assembled and cached."
+    },
+    {
+      "path": "docs/reference/prompt-caching.md",
+      "category": "docs_explainer",
+      "mode": "reference_only",
+      "note": "Docs that explain how prompts are assembled and cached."
+    },
+    {
+      "path": "docs/reference/templates/AGENTS.dev.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/reference/templates/AGENTS.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/reference/templates/BOOT.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/reference/templates/BOOTSTRAP.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/reference/templates/HEARTBEAT.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/reference/templates/IDENTITY.dev.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/reference/templates/IDENTITY.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/reference/templates/SOUL.dev.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/reference/templates/SOUL.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/reference/templates/TOOLS.dev.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/reference/templates/TOOLS.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/reference/templates/USER.dev.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/reference/templates/USER.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "docs/start/bootstrapping.md",
+      "category": "docs_explainer",
+      "mode": "reference_only",
+      "note": "Docs that explain how prompts are assembled and cached."
+    },
+    {
+      "path": "extensions/acpx/skills/acp-router/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "extensions/diffs/skills/diffs/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "extensions/feishu/skills/feishu-doc/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "extensions/feishu/skills/feishu-drive/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "extensions/feishu/skills/feishu-perm/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "extensions/feishu/skills/feishu-wiki/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "extensions/lobster/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "extensions/open-prose/skills/prose/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "extensions/open-prose/skills/prose/guidance/system-prompt.md",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "extensions/open-prose/skills/prose/state/filesystem.md",
+      "category": "extension_prompt_assets",
+      "mode": "extension_specific",
+      "note": "Extension-specific prompt or guidance assets."
+    },
+    {
+      "path": "skills/1password/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/apple-notes/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/apple-reminders/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/bear-notes/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/blogwatcher/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/blucli/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/bluebubbles/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/camsnap/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/canvas/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/clawhub/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/coding-agent/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/discord/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/eightctl/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/gemini/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/gh-issues/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/gifgrep/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/github/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/gog/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/goplaces/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/healthcheck/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/himalaya/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/imsg/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/mcporter/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/model-usage/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/nano-banana-pro/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/nano-pdf/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/notion/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/obsidian/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/openai-image-gen/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/openai-whisper-api/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/openai-whisper/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/openhue/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/oracle/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/ordercli/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/peekaboo/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/sag/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/session-logs/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/sherpa-onnx-tts/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/skill-creator/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/slack/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/songsee/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/sonoscli/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/spotify-player/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/summarize/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/things-mac/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/tmux/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/trello/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/video-frames/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/voice-call/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/wacli/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/weather/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "skills/xurl/SKILL.md",
+      "category": "skills_on_demand",
+      "mode": "on_demand_read",
+      "note": "Skill instructions are listed in the system prompt and read on demand via the read tool."
+    },
+    {
+      "path": "src/agents/pi-embedded-runner/system-prompt.ts",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "src/agents/sanitize-for-prompt.ts",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "src/agents/skills.ts",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "src/agents/skills/workspace.ts",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "src/agents/system-prompt-params.ts",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "src/agents/system-prompt-report.ts",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "src/agents/system-prompt.ts",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "src/agents/workspace-templates.ts",
+      "category": "message_templates",
+      "mode": "message_or_export_template",
+      "note": "Outbound message / export templates rather than model-facing system prompts."
+    },
+    {
+      "path": "src/auto-reply/reply.triggers.group-intro-prompts.cases.ts",
+      "category": "misc_prompt_related",
+      "mode": "misc",
+      "note": "Prompt-adjacent source file kept for completeness."
+    },
+    {
+      "path": "src/auto-reply/reply/commands-system-prompt.ts",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "src/auto-reply/reply/export-html/template.css",
+      "category": "message_templates",
+      "mode": "message_or_export_template",
+      "note": "Outbound message / export templates rather than model-facing system prompts."
+    },
+    {
+      "path": "src/auto-reply/reply/export-html/template.html",
+      "category": "message_templates",
+      "mode": "message_or_export_template",
+      "note": "Outbound message / export templates rather than model-facing system prompts."
+    },
+    {
+      "path": "src/auto-reply/reply/export-html/template.js",
+      "category": "message_templates",
+      "mode": "message_or_export_template",
+      "note": "Outbound message / export templates rather than model-facing system prompts."
+    },
+    {
+      "path": "src/auto-reply/reply/response-prefix-template.ts",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "src/auto-reply/reply/session-reset-prompt.ts",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "src/cli/prompt.ts",
+      "category": "cli_and_onboarding_prompts",
+      "mode": "interactive_ui_prompt",
+      "note": "CLI / onboarding / configuration prompts shown to the operator."
+    },
+    {
+      "path": "src/commands/auth-choice-prompt.ts",
+      "category": "misc_prompt_related",
+      "mode": "misc",
+      "note": "Prompt-adjacent source file kept for completeness."
+    },
+    {
+      "path": "src/commands/doctor-prompter.ts",
+      "category": "cli_and_onboarding_prompts",
+      "mode": "interactive_ui_prompt",
+      "note": "CLI / onboarding / configuration prompts shown to the operator."
+    },
+    {
+      "path": "src/gateway/agent-prompt.ts",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "src/gateway/gateway-config-prompts.shared.ts",
+      "category": "cli_and_onboarding_prompts",
+      "mode": "interactive_ui_prompt",
+      "note": "CLI / onboarding / configuration prompts shown to the operator."
+    },
+    {
+      "path": "src/gateway/openresponses-prompt.ts",
+      "category": "runtime_prompt_assembly",
+      "mode": "direct_runtime_logic",
+      "note": "Core code that assembles or transforms prompts before model execution."
+    },
+    {
+      "path": "src/gateway/server-methods/AGENTS.md",
+      "category": "workspace_templates",
+      "mode": "direct_or_bootstrap",
+      "note": "Workspace bootstrap / operator instruction files that can be injected into runs or seed new workspaces."
+    },
+    {
+      "path": "src/line/flex-templates.ts",
+      "category": "message_templates",
+      "mode": "message_or_export_template",
+      "note": "Outbound message / export templates rather than model-facing system prompts."
+    },
+    {
+      "path": "src/line/template-messages.ts",
+      "category": "message_templates",
+      "mode": "message_or_export_template",
+      "note": "Outbound message / export templates rather than model-facing system prompts."
+    },
+    {
+      "path": "src/terminal/prompt-select-styled.ts",
+      "category": "cli_and_onboarding_prompts",
+      "mode": "interactive_ui_prompt",
+      "note": "CLI / onboarding / configuration prompts shown to the operator."
+    },
+    {
+      "path": "src/terminal/prompt-style.ts",
+      "category": "cli_and_onboarding_prompts",
+      "mode": "interactive_ui_prompt",
+      "note": "CLI / onboarding / configuration prompts shown to the operator."
+    },
+    {
+      "path": "src/wizard/clack-prompter.ts",
+      "category": "cli_and_onboarding_prompts",
+      "mode": "interactive_ui_prompt",
+      "note": "CLI / onboarding / configuration prompts shown to the operator."
+    },
+    {
+      "path": "src/wizard/prompts.ts",
+      "category": "cli_and_onboarding_prompts",
+      "mode": "interactive_ui_prompt",
+      "note": "CLI / onboarding / configuration prompts shown to the operator."
+    }
+  ]
+}
